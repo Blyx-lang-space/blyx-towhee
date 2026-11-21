@@ -1,0 +1,15 @@
+use towhee;
+
+fn main() {
+    let indent = [0, 4, 12];
+    let widths = [60, 88, 70];
+    let step = 4.0;
+    let limit = 80.0;
+    let result = towhee_lint(indent, widths, step, limit);
+    if len(result) == 0 { println!("invalid"); return; }
+    let mut i = 0;
+    while i < len(result) {
+        println!(at(result, i));
+        i += 1;
+    }
+}

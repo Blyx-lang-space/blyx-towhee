@@ -1,0 +1,57 @@
+{
+  "name": "blyx-towhee",
+  "displayName": "Blyx Towhee",
+  "description": "Combine indentation and line-width diagnostics for a measured source file.",
+  "version": "0.1.0",
+  "publisher": "RahulChaube",
+  "license": "(MIT OR Apache-2.0)",
+  "icon": "logo.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "keywords": [
+    "blyx",
+    "towhee",
+    "framework"
+  ],
+  "homepage": "https://www.blyx-lang.space/packages/towhee",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-towhee.git",
+    "directory": "editor"
+  },
+  "bugs": {
+    "url": "https://github.com/Rahulchaube1/blyx-towhee/issues"
+  },
+  "extensionDependencies": [
+    "RahulChaube.blyx-language"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets/framework.json"
+      }
+    ],
+    "walkthroughs": [
+      {
+        "id": "towhee.start",
+        "title": "Get started with Towhee",
+        "description": "Combine indentation and line-width diagnostics for a measured source file.",
+        "steps": [
+          {
+            "id": "run",
+            "title": "Run the Towhee example",
+            "description": "Create an empty .blyx file, insert blyx-towhee-demo and choose **Blyx: Run File**.\n[Open the documentation](https://www.blyx-lang.space/packages/towhee)",
+            "media": {
+              "markdown": "walkthrough.md"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
