@@ -6,6 +6,9 @@ Combine indentation and line-width diagnostics for a measured source file. This 
 
 A line can have acceptable length but invalid indentation. Preserve both counts and show the earliest actionable row. [PEP 8, indentation and line length](https://peps.python.org/pep-0008/)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-towhee](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-towhee.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-towhee)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-towhee** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-towhee-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/towhee#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-towhee-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-towhee-starter-0.1.0.zip)
