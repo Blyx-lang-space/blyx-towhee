@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(towhee_batch_header());
+    println!(towhee_batch_record("0,4,12\t60,88,70\t4.0\t80.0"));
+    println!(towhee_batch_record("0,4\t8,12\t4.0\t80.0"));
+}
