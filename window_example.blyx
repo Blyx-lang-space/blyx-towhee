@@ -1,0 +1,11 @@
+use std::cli;
+use std::text;
+use window;
+use batch;
+
+fn main() {
+    let binding = towhee_bind_columns("trace_id\tlimit\tstep\twidths\tindent");
+    let result = towhee_bound_record(binding, "request-42\t80.0\t4.0\t60,88,70\t0,4,12");
+    println!("Bound result");
+    println!(result);
+}

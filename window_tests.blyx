@@ -1,0 +1,22 @@
+use std::cli;
+use std::text;
+use window;
+use batch;
+
+fn main() {
+    let binding = towhee_bind_columns("trace_id\tlimit\tstep\twidths\tindent");
+    let result = towhee_bound_record(binding, "request-42\t80.0\t4.0\t60,88,70\t0,4,12");
+
+    let a0 = towhee_batch_record("0,4,12\t60,88,70\t4.0\t80.0");
+    let b0 = towhee_bound_record(binding, "request-42\t80.0\t4.0\t60,88,70\t0,4,12");
+    if len(a0) != len(b0) || at(a0, 0) != 0.0 { process_exit(1); }
+    let mut pos0 = 0; while pos0 < len(a0) { if at(a0, pos0) != at(b0, pos0) { process_exit(2); } pos0 += 1; }
+    let a1 = towhee_batch_record("0,4\t8,12\t4.0\t80.0");
+    let b1 = towhee_bound_record(binding, "request-42\t80.0\t4.0\t8,12\t0,4");
+    if len(a1) != len(b1) || at(a1, 0) != 0.0 { process_exit(1); }
+    let mut pos1 = 0; while pos1 < len(a1) { if at(a1, pos1) != at(b1, pos1) { process_exit(2); } pos1 += 1; }
+    if args_len(towhee_bind_columns("trace_id\tlimit\tstep\twidths\tindent\tindent")) != 0 { process_exit(3); }
+    if args_len(towhee_bind_columns("trace_id")) != 0 { process_exit(4); }
+    if at(towhee_bound_record(binding, "too short"), 0) != -1.0 { process_exit(5); }
+    if at(towhee_bound_record(args_new(), ""), 0) != -1.0 { process_exit(6); }
+}
